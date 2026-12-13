@@ -1,0 +1,281 @@
+{
+  "character": "Comets",
+  "format": "PNG RGBA",
+  "target_resolution": "1024x1024 or higher",
+  "assets": {
+    "character": [
+      {
+        "file": "main.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "front.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "side.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "three_quarter.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "character_reference.png",
+        "status": "not_generated"
+      }
+    ],
+    "expressions": [
+      {
+        "file": "neutral.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "happy.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "laughing.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "smiling.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "angry.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "furious.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "sad.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "crying.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "scared.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "surprised.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "shocked.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "confused.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "suspicious.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "embarrassed.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "worried.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "sleepy.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "excited.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "evil_smile.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "disappointed.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "determined.png",
+        "status": "not_generated"
+      }
+    ],
+    "reactions": [
+      {
+        "file": "reaction_hello.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_goodbye.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_facepalm.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_laugh.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_scream.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_panic.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_confused.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_shocked.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_crying.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_thinking.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_celebrating.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_rolling_eyes.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_pointing.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_agreeing.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "reaction_disagreeing.png",
+        "status": "not_generated"
+      }
+    ],
+    "poses": [
+      {
+        "file": "floating.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "rotating.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "moving_left.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "moving_right.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "moving_up.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "moving_down.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "jumping.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "shaking.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "spinning.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "sleeping.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "talking.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "waving.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "celebrating.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "attacking.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "defending.png",
+        "status": "not_generated"
+      }
+    ],
+    "animation_parts": [
+      {
+        "file": "eyes_open.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "eyes_closed.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "eyes_half_closed.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "mouth_neutral.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "mouth_open.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "mouth_smile.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "mouth_sad.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "mouth_angry.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "mouth_talking_01.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "mouth_talking_02.png",
+        "status": "not_generated"
+      },
+      {
+        "file": "mouth_talking_03.png",
+        "status": "not_generated"
+      }
+    ]
+  }
+}
